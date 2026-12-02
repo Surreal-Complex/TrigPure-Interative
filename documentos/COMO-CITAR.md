@@ -41,7 +41,7 @@ Se reproduzir ou adaptar uma figura, exercício, questão ou jogo:
 
 > Título da obra/atividade: @@@@. Autoria específica: @@@@. Fonte: @@@@. Licença/permissão: @@@@. Alterações realizadas: @@@@. Data de consulta: @@@@.
 
-**Atenção:** citar uma fonte é diferente de obter autorização para copiar, modificar ou redistribuir seu conteúdo. Os textos e códigos autorais do projeto ainda estão com licenças pendentes. Consulte [LICENCIAMENTO.md](LICENCIAMENTO.md) e [REGISTRO-DE-FONTES-E-LICENCAS.md](REGISTRO-DE-FONTES-E-LICENCAS.md). Para conteúdos de PhET, LibreTexts, OBMEP e outros, cite a **obra e o autor originais**, além do link de acesso.
+**Atenção:** citar uma fonte é diferente de obter autorização para copiar, modificar ou redistribuir seu conteúdo. Palácio Trigonométrico e Missão dos Quadrantes usam [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br). Para reutilizar esses jogos, consulte o modelo de atribuição em [Licenciamento](LICENCIAMENTO.md). As licenças dos demais textos e arquivos de código seguem pendentes. Consulte [LICENCIAMENTO.md](LICENCIAMENTO.md) e [REGISTRO-DE-FONTES-E-LICENCAS.md](REGISTRO-DE-FONTES-E-LICENCAS.md). Para conteúdos de PhET, LibreTexts, OBMEP e outros, cite a **obra e o autor originais**, além do link de acesso.
 
 ## 4. Modelo BibTeX para LaTeX
 

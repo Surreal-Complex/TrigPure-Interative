@@ -21,8 +21,9 @@
 | Base desta edição | Commit de origem `46c1ea40341bc13d013aa4d50fc8dd073e773a63` | Versão de referência preservada no histórico do projeto. |
 | URL desta edição | https://trigonometria-interativa.pastelkey1.chatgpt.site/ | Endereço de consulta e citação. |
 | Contato público | @@@@ | Preferir endereço institucional ou próprio para o projeto, com autorização de divulgação. |
-| Licença dos textos, imagens autorais e atividades | @@@@ | Aprovação dos titulares; consultar `LICENCIAMENTO.md`. |
-| Licença do código e jogos autorais | @@@@ | Aprovação dos titulares; consultar `LICENCIAMENTO.md`. |
+| Licença dos demais textos, imagens autorais e atividades | @@@@ | Aprovação dos titulares; consultar `LICENCIAMENTO.md`. |
+| Licença de Palácio Trigonométrico e Missão dos Quadrantes | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br) | Confirmada em 02/12/2026. O alcance consta em [Licenciamento](LICENCIAMENTO.md). |
+| Licença dos demais arquivos de código | @@@@ | Aprovação dos titulares. |
 | Responsável pelo tratamento de dados, se aplicável | @@@@ | Conferir configuração e fluxo de dados, conforme `PRIVACIDADE.md`. |
 | Financiamento, apoio e logomarcas | @@@@ | Apenas divulgar quem realmente apoiou e autorizou o uso da marca. |
 
