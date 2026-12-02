@@ -8,8 +8,8 @@
 | --- | --- | --- | --- | --- |
 | Textos e atividades próprios | Páginas `estudar/`, `praticar/`, `conteudos/`, `materiais/` | Publicação local | **@@@@** | Confirmar quem escreveu, revisou, originalidade, decisões de licença. |
 | Scripts e interações | `assets/rea.js`, `interacoes.js` | Código local | **@@@@** | Identificar titularidade e dependências. |
-| Jogo Palácio Trigonométrico | `palacio-trigonometrico.html` | Jogo local | **@@@@** | Confirmar autores humanos, contribuições de IA, assets e licença. |
-| Jogo Missão Quadrantes | `jogos/missao-quadrantes.html` | Jogo local | **@@@@** | Confirmar código, gráficos, autoria e licença. |
+| Jogo Palácio Trigonométrico | [Página e atribuição](../palacio-trigonometrico.html#licenca) | Código, questões, textos e ilustrações do jogo | **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br)**, confirmada em 02/12/2026 | Creditar a equipe TrigPure Interative, a fonte e a licença, e indicar mudanças. |
+| Jogo Missão dos Quadrantes | [Página e atribuição](../jogos/missao-quadrantes.html#licenca) | Código, questões, textos e ilustrações do jogo | **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br)**, confirmada em 02/12/2026 | Creditar a equipe TrigPure Interative, a fonte e a licença, e indicar mudanças. |
 | Tipografias, desenhos, SVGs e ícones do site | HTML, CSS, eventuais assets | Interface local | **@@@@** | Checar se todos são próprios ou se exigem créditos. |
 | Mathematics LibreTexts (geral) | https://math.libretexts.org/ | Link de consulta | **Varia por livro e página.** | Ver três páginas específicas conferidas abaixo; não presumir licença única do portal. |
 | 🟨 OpenStax via LibreTexts — *Precalculus 2e*, capítulo 5 | [Trigonometric Functions](https://math.libretexts.org/Bookshelves/Precalculus/Precalculus_2e_%28OpenStax%29/05%3A_Trigonometric_Functions) | Link localizado em `conteudos/index.html` | **CC BY 4.0**; atribuição OpenStax na página, conferida em 16/11/2026 | Conferir versão, figuras e exceções antes de adaptar; publicar atribuição específica se houver reuso. |

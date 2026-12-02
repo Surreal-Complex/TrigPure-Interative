@@ -12,7 +12,7 @@ A edição pública está disponível para consulta. Alterações na edição of
 
 ## 3. Direitos sobre conteúdos e software
 
-As permissões para modificar ou redistribuir os materiais ainda dependem da confirmação dos titulares. Licenças autorais: **@@@@**. Licenças de código e jogos: **@@@@**. Condições para modificações e redistribuição: **@@@@**. Até a decisão formal, consultar `LICENCIAMENTO.md`, `CREDITOS-E-REFERENCIAS.md` e os avisos próprios de cada obra.
+Palácio Trigonométrico e Missão dos Quadrantes podem ser compartilhados e adaptados conforme a licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br). Consulte o alcance e o modelo de atribuição em [Licenciamento](LICENCIAMENTO.md). Para os demais materiais, as condições de reutilização seguem os avisos de cada obra ou aguardam confirmação dos titulares.
 
 Direitos de terceiros, marcas e logotipos permanecem com seus respectivos titulares. Consulte as condições de cada site externo antes de copiar, distribuir ou adaptar seu conteúdo.
 

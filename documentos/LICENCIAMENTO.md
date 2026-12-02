@@ -1,8 +1,21 @@
-# Licenciamento e direitos autorais — minuta
+# Licenciamento e direitos autorais
 
-> **LICENÇA NÃO DEFINIDA.** 🟨 As licenças externas identificadas na [auditoria](AUDITORIA-DE-PENDENCIAS.md) foram pré-verificadas, **mas não concedem licença ao conteúdo autoral do nosso site**. Esta página é uma minuta informativa; **não constitui concessão de licença**, nem autoriza por si só copiar, adaptar ou redistribuir todos os conteúdos do repositório. Os titulares devem escolher e aprovar expressamente as licenças antes de criar um arquivo `LICENSE` definitivo ou aplicar selos Creative Commons.
+> Esta página registra as licenças confirmadas por obra e as decisões que ainda exigem confirmação. A licença geral do site está pendente.
 
-## 1. Titularidade e autorização
+## Licença dos jogos
+
+A equipe confirmou em 2 de dezembro de 2026 a licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br) (Creative Commons Atribuição 4.0 Internacional) para estes jogos.
+
+- [Palácio Trigonométrico](../palacio-trigonometrico.html#licenca) (`palacio-trigonometrico.html`).
+- [Missão dos Quadrantes](../jogos/missao-quadrantes.html#licenca) (`jogos/missao-quadrantes.html`).
+
+A licença cobre o código, as questões, os textos e as ilustrações próprios incorporados a esses dois arquivos. A marca e os ícones compartilhados do site ficam fora deste alcance.
+
+Ao compartilhar os jogos ou uma adaptação, cite o título, a equipe, a página original e a licença. Indique se fez alterações. A licença também permite uso comercial nos seus termos.
+
+> **Modelo de atribuição:** [título do jogo], equipe TrigPure Interative (Jessica Camily Hildebrandt e Peterson Luiz do Nascimento da Silva), [endereço da página do jogo], [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br). [Indique as alterações, se houver.]
+
+## 1. Titularidade e autorização dos demais materiais
 
 - Autores do projeto confirmados no diagnóstico acadêmico: **Jessica Camily Hildebrandt** e **Peterson Luiz do Nascimento da Silva**. Contribuições individuais, direitos sobre cada arquivo e aprovação: **@@@@**.
 - Instituição e eventual titularidade patrimonial por vínculos ou instrumentos acadêmicos: **@@@@**.
@@ -14,9 +27,9 @@
 
 | Componente | Decisão pendente | Referência para decidir |
 | --- | --- | --- |
-| Textos, roteiros, exercícios, avaliações e PDFs originais | **@@@@** | Exemplos: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt) ou [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pt). |
-| Imagens, ilustrações e diagramas criados pelo grupo | **@@@@** | Verificar quem detém direitos e definir licença por item. |
-| Código-fonte, scripts e jogos de autoria própria | **@@@@** | Exemplo: [MIT](https://opensource.org/license/mit), após checagem de titulares/dependências. |
+| Demais textos, roteiros, exercícios, avaliações e PDFs originais | **@@@@** | Exemplos: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt) ou [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pt). |
+| Demais imagens, ilustrações e diagramas criados pelo grupo | **@@@@** | Verificar quem detém direitos e definir licença por item. |
+| Demais arquivos de código-fonte e scripts | **@@@@** | Exemplo: [MIT](https://opensource.org/license/mit), após checagem de titulares/dependências. |
 | Materiais adaptados de terceiros | **@@@@** | Respeitar a licença específica da fonte, inclusive exigências de atribuição, compartilhamento e uso não comercial. |
 | Logos, nomes, marcas e elementos institucionais | **@@@@** | Confirmar autorização da instituição; não presumir que integram uma licença aberta. |
 
@@ -34,7 +47,7 @@ Se houve adaptação de conteúdo CC, informe que foi adaptado e registre as alt
 
 1. Confirmar por escrito os titulares e direitos necessários, inclusive contribuição de terceiros e condições institucionais.
 2. Selecionar a licença apropriada para cada categoria e registrar em `REGISTRO-DE-FONTES-E-LICENCAS.md`.
-3. Criar `LICENSE` **somente quando** a licença de código tiver sido aprovada; conservar o texto oficial integral e preencher os campos de titularidade/ano.
+3. Ao aprovar uma licença geral para o código, registrar seu texto oficial e a titularidade em `LICENSE` na raiz. Para licenças por obra, manter os avisos junto de cada obra.
 4. Publicar os avisos das licenças de materiais didáticos em suas páginas/PDFs e atualizar os campos `@@@@` desta minuta e de `sobre/index.html`.
 5. Conferir incompatibilidades: por exemplo, material **NC** ou **SA** não deve ser misturado e relicenciado como se todo o conjunto fosse CC BY.
 
@@ -42,4 +55,4 @@ Se houve adaptação de conteúdo CC, informe que foi adaptado e registre as alt
 
 Ferramenta identificada: **ChatGPT (OpenAI)**, usada como apoio à concepção/implementação e redação preliminar de partes do projeto. Outros sistemas usados: **@@@@**. O escopo confirmado está nos [créditos](CREDITOS-E-REFERENCIAS.md). Versões e histórico completo: **@@@@**. Revisão, validação matemática, editorial e jurídica por responsáveis humanos: **@@@@**. A assistência de IA não substitui a atribuição de direitos a titulares nem comprova originalidade ou segurança jurídica.
 
-Data da decisão formal de licença: **@@@@**. Responsáveis que concordaram: **@@@@**.
+Decisão formal sobre as licenças pendentes: **@@@@**. Responsáveis por essas aprovações: **@@@@**.
