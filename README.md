@@ -1,6 +1,6 @@
 # TrigPure Interative
 
-Recurso educacional de trigonometria para ensino médio e mediação docente, de Jessica Camily Hildebrandt e Peterson Luiz do Nascimento da Silva. Tem sete abas, dez capítulos, laboratórios interativos, banco de 60 questões, listas, roteiro de investigação e dois jogos. O progresso de estudos é local e opcional.
+Recurso educacional de trigonometria para ensino médio e mediação docente, de Jessica Camily Hildebrant e Peterson Luiz do Nascimento da Silva. Tem sete abas, dez capítulos, laboratórios interativos, banco de 60 questões, listas, roteiro de investigação e dois jogos. O progresso de estudos é local e opcional.
 
 - [Abrir o TrigPure Interative](https://trigonometria-interativa.pastelkey1.chatgpt.site/)
 - [Guia de edição do site e do código](documentos/GUIA-DE-EDICAO.md)

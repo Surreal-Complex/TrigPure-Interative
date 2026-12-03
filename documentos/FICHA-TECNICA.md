@@ -8,7 +8,7 @@
 | Natureza | Recurso educacional digital, com proposta de REA | A condição de REA dependerá da publicação de licenças compatíveis e permissões válidas. |
 | Área | Matemática — Trigonometria | Conferência pedagógica. |
 | Público | Estudantes do Ensino Médio e professores de Matemática | Confirmar outras faixas etárias, se houver. |
-| Autores do projeto | Jessica Camily Hildebrandt; Peterson Luiz do Nascimento da Silva | Grafia confirmada em *Diagnóstico de OA para REA* (23/10/2026). Funções e direitos por item: **@@@@**. |
+| Autores do projeto | Jessica Camily Hildebrant; Peterson Luiz do Nascimento da Silva | Autoria registrada em *Diagnóstico de OA para REA* (23/10/2026), com grafia atualizada. Funções e direitos por item: **@@@@**. |
 | Responsável por conteúdo matemático | @@@@ | Identificar quem revisou as explicações, gabaritos e jogos. |
 | Responsável técnico pelo site | @@@@ | Confirmar pessoa ou equipe mantenedora. |
 | Instituição | @@@@ | Documentação acadêmica/institucional; não inferir vínculo pela conta GitHub. |

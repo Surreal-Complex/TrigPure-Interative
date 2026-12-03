@@ -13,11 +13,11 @@ A licença cobre o código, as questões, os textos e as ilustrações próprios
 
 Ao compartilhar os jogos ou uma adaptação, cite o título, a equipe, a página original e a licença. Indique se fez alterações. A licença também permite uso comercial nos seus termos.
 
-> **Modelo de atribuição:** [título do jogo], equipe TrigPure Interative (Jessica Camily Hildebrandt e Peterson Luiz do Nascimento da Silva), [endereço da página do jogo], [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br). [Indique as alterações, se houver.]
+> **Modelo de atribuição:** [título do jogo], equipe TrigPure Interative (Jessica Camily Hildebrant e Peterson Luiz do Nascimento da Silva), [endereço da página do jogo], [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br). [Indique as alterações, se houver.]
 
 ## 1. Titularidade e autorização dos demais materiais
 
-- Autores do projeto confirmados no diagnóstico acadêmico: **Jessica Camily Hildebrandt** e **Peterson Luiz do Nascimento da Silva**. Contribuições individuais, direitos sobre cada arquivo e aprovação: **@@@@**.
+- Autores do projeto confirmados no diagnóstico acadêmico: **Jessica Camily Hildebrant** e **Peterson Luiz do Nascimento da Silva**. Contribuições individuais, direitos sobre cada arquivo e aprovação: **@@@@**.
 - Instituição e eventual titularidade patrimonial por vínculos ou instrumentos acadêmicos: **@@@@**.
 - Outras pessoas que desenharam, programaram, revisaram ou contribuíram com conteúdo: **@@@@**.
 - Autorização escrita para distribuir e sublicenciar as contribuições: **@@@@**.
