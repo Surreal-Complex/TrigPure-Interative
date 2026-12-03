@@ -31,6 +31,16 @@
 
 O projeto oferece as áreas **Estudar, Explorar, Praticar, Jogar, Professores e Sobre**. Há jogos e atividades de manipulação interativa. Listas, roteiros, avaliações e outros PDFs ainda podem ser adicionados posteriormente; cada material deverá ter sua própria identificação de autoria, fonte, versão e licença.
 
+## Alinhamento dos jogos à BNCC
+
+| Habilidade | Jogo ou atividade | Alcance |
+| --- | --- | --- |
+| **EM13MAT308** | Palácio Trigonométrico | Resolução de problemas de altura com relações trigonométricas em triângulos. A elaboração de novos problemas cabe à mediação docente. |
+| **EM13MAT306** | Missão dos Quadrantes, com reforço no Palácio Trigonométrico | Preparação com coordenadas, quadrantes e valores de seno e cosseno. A análise de um fenômeno periódico real e a comparação com gráficos de seno ou cosseno requerem atividade complementar. |
+| **EM13MAT105** | Missão dos Quadrantes com a ficha de aula | Uso de reflexões nos eixos para construir pontos do círculo e explicar mudanças de sinal. A atividade desenvolve a reflexão dentro do conjunto de transformações da habilidade. |
+
+Consulte o [quadro de habilidades na aba Jogar](../jogar/index.html#bncc) e a [BNCC do Ensino Médio (MEC)](https://cdn.mec.gov.br/basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf#page=535), páginas impressas 534 e 537.
+
 ## Declaração a finalizar
 
 “Os responsáveis identificados acima confirmam a autoria das partes originais, os direitos de reutilização de eventuais componentes de terceiros, a revisão matemática e as permissões necessárias para a licença indicada.” **Situação: @@@@ — não assinada/confirmada neste documento.**
