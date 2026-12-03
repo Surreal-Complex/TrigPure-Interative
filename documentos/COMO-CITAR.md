@@ -7,7 +7,7 @@
 | Campo | Informação |
 | --- | --- |
 | Título | TrigPure Interative: Aprenda, Explore, Pratique e Jogue |
-| Autores | Jessica Camily Hildebrandt; Peterson Luiz do Nascimento da Silva |
+| Autores | Jessica Camily Hildebrant; Peterson Luiz do Nascimento da Silva |
 | Ano | 2026 |
 | Tipo | Site educacional / recurso educacional digital sobre Trigonometria |
 | URL da edição consultada | https://trigonometria-interativa.pastelkey1.chatgpt.site/ |
@@ -19,7 +19,7 @@
 
 ## 1. Referência sugerida em estilo ABNT
 
-HILDEBRANDT, Jessica Camily; SILVA, Peterson Luiz do Nascimento da. **TrigPure Interative: aprenda, explore, pratique e jogue**. [Site educacional]. 2026. Disponível em: https://trigonometria-interativa.pastelkey1.chatgpt.site/ Acesso em: [data da consulta].
+HILDEBRANT, Jessica Camily; SILVA, Peterson Luiz do Nascimento da. **TrigPure Interative: aprenda, explore, pratique e jogue**. [Site educacional]. 2026. Disponível em: https://trigonometria-interativa.pastelkey1.chatgpt.site/ Acesso em: [data da consulta].
 
 - Substitua [data da consulta] pela data em que **você** consultou a página (exemplo de formato: `16 nov. 2026`).
 - Se a instituição exigir versão, local de publicação, editora, identificação do projeto ou outro elemento, acrescente os dados **confirmados** em `FICHA-TECNICA.md`.
@@ -27,15 +27,15 @@ HILDEBRANDT, Jessica Camily; SILVA, Peterson Luiz do Nascimento da. **TrigPure I
 
 ## 2. Citação dentro do texto
 
-- **Citação indireta, entre parênteses:** (Hildebrandt; Silva, 2026).
-- **Citação narrativa:** Conforme Hildebrandt e Silva (2026), ...
+- **Citação indireta, entre parênteses:** (Hildebrant; Silva, 2026).
+- **Citação narrativa:** Conforme Hildebrant e Silva (2026), ...
 - **Recurso ou jogo específico:** identifique também o título, o endereço da página específica e os autores daquele recurso, que podem diferir dos autores gerais do site.
 
 ## 3. Créditos em atividades, slides ou sequências didáticas
 
 Exemplo de crédito curto quando houver apenas indicação da fonte:
 
-> Fonte: HILDEBRANDT; SILVA (2026). *TrigPure Interative*. https://trigonometria-interativa.pastelkey1.chatgpt.site/ Acesso em: [data da consulta].
+> Fonte: HILDEBRANT; SILVA (2026). *TrigPure Interative*. https://trigonometria-interativa.pastelkey1.chatgpt.site/ Acesso em: [data da consulta].
 
 Se reproduzir ou adaptar uma figura, exercício, questão ou jogo:
 
@@ -46,8 +46,8 @@ Se reproduzir ou adaptar uma figura, exercício, questão ou jogo:
 ## 4. Modelo BibTeX para LaTeX
 
 ```bibtex
-@misc{hildebrandt_silva_trigonometria_2026,
-  author       = {Hildebrandt, Jessica Camily and Silva, Peterson Luiz do Nascimento da},
+@misc{hildebrant_silva_trigonometria_2026,
+  author       = {Hildebrant, Jessica Camily and Silva, Peterson Luiz do Nascimento da},
   title        = {TrigPure Interative: Aprenda, Explore, Pratique e Jogue},
   year         = {2026},
   howpublished = {Recurso educacional digital},

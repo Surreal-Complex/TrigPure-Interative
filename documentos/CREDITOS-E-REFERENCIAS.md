@@ -6,7 +6,7 @@
 
 | Função | Nome/entidade | Situação |
 | --- | --- | --- |
-| Autoria do projeto | Jessica Camily Hildebrandt; Peterson Luiz do Nascimento da Silva | Contribuições individuais, direitos e anuência: `@@@@`. |
+| Autoria do projeto | Jessica Camily Hildebrant; Peterson Luiz do Nascimento da Silva | Contribuições individuais, direitos e anuência: `@@@@`. |
 | Programação e desenvolvimento dos jogos | @@@@ | Identificar quem criou ou cedeu cada código-fonte. |
 | Revisão conceitual e resolução dos exercícios | @@@@ | Conferência matemática e pedagógica. |
 | Orientação acadêmica | @@@@ | Nome e autorização para divulgação. |

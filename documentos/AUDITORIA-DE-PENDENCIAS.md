@@ -4,7 +4,7 @@
 
 | Item | Evidência |
 | --- | --- |
-| Autoria geral | Jessica Camily Hildebrandt e Peterson Luiz do Nascimento da Silva, conforme o *Diagnóstico de OA para REA* de 23/10/2026. Os direitos e as contribuições por material exigem confirmação. |
+| Autoria geral | Jessica Camily Hildebrant e Peterson Luiz do Nascimento da Silva, conforme o *Diagnóstico de OA para REA* de 23/10/2026. Os direitos e as contribuições por material exigem confirmação. |
 | Disciplina | O diagnóstico registra “Tec. Ensino de Matemática”. O nome oficial por extenso requer confirmação. |
 | Origem | O projeto era apresentado como Trigonometria Interativa no [repositório TrigTest](https://github.com/Surreal-Complex/TrigTest). O [ZIP histórico](historico-trigtest-46c1ea4.zip) preserva a íntegra do commit `46c1ea40341bc13d013aa4d50fc8dd073e773a63`. |
 | Uso de IA | ChatGPT (OpenAI) auxiliou planejamento, interface, código, rascunhos, documentação e verificações técnicas. |
