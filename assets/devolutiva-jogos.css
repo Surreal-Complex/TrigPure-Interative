@@ -1,0 +1,81 @@
+.devolutiva-anotacoes {
+  margin: 12px 0;
+}
+
+.devolutiva-anotacoes summary {
+  width: fit-content;
+  cursor: pointer;
+  color: var(--p1, var(--p));
+  font-weight: 650;
+  margin-bottom: 6px;
+}
+
+.devolutiva-anotacoes label,
+.devolutiva-painel label {
+  display: block;
+  font-weight: 650;
+}
+
+.devolutiva-anotacoes p,
+.devolutiva-painel p {
+  margin: 4px 0 8px;
+  line-height: 1.5;
+}
+
+.devolutiva-anotacoes textarea,
+.devolutiva-painel textarea,
+.devolutiva-painel input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--line, #ad9ac6);
+  border-radius: 10px;
+  background: var(--card, #fff);
+  color: inherit;
+  font: inherit;
+}
+
+.devolutiva-anotacoes textarea,
+.devolutiva-painel textarea {
+  resize: vertical;
+}
+
+.devolutiva-anotacoes :focus-visible,
+.devolutiva-painel :focus-visible {
+  outline: 3px solid var(--gold, #c27f20);
+  outline-offset: 3px;
+}
+
+.devolutiva-painel {
+  margin: 18px 0;
+  padding: 14px;
+  border: 1px solid var(--line, #d8c8e9);
+  border-radius: 12px;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.devolutiva-painel h3 {
+  margin: 0 0 6px;
+}
+
+.devolutiva-painel label {
+  margin-top: 12px;
+}
+
+.devolutiva-painel a {
+  color: var(--p1, var(--p));
+  text-decoration: underline;
+}
+
+.devolutiva-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 0;
+}
+
+.devolutiva-status:not(:empty),
+#opcoes-de-envio:not([hidden]) {
+  margin-top: 12px;
+}

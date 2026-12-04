@@ -36,7 +36,9 @@ button.bad{background:var(--bad);color:#fff;border-color:var(--bad)}
 #end{text-align:center;padding:20px 8px}
 .game-license{margin-top:20px;padding-top:12px;border-top:1px solid currentColor;font-size:.875rem;line-height:1.55}.game-license p{margin:0 0 6px}.game-license a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 .back-link{display:inline-block;color:var(--p1);font-size:.9rem;font-weight:750;margin:0 0 11px}
+#end h2{color:var(--p1);margin:0 0 6px}
 </style>
+<link rel="stylesheet" href="assets/devolutiva-jogos.css">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png"><link rel="icon" type="image/svg+xml" href="assets/logo-trigonometria.svg"><link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png"><link rel="license" href="https://creativecommons.org/licenses/by/4.0/"></head>
 <body>
 <main>
@@ -48,19 +50,26 @@ button.bad{background:var(--bad);color:#fff;border-color:var(--bad)}
 <div class="card" id="game">
 <span class="tag" id="tag"></span>
 <div id="fig"></div>
-<div id="q" role="heading" aria-level="2"></div>
+<div id="q" role="heading" aria-level="2" tabindex="-1"></div>
+<div id="anotacoes-do-jogo"></div>
 <div id="opts" role="group" aria-label="Alternativas da questão"></div>
 <div id="info" role="status" aria-live="polite"></div>
 <div id="msg" role="status" aria-live="polite"></div>
 <div class="row"><button id="hb">Dica</button><button class="pri" id="nx" style="display:none">Próximo</button></div>
 </div>
-<div class="card" id="end" style="display:none"></div>
+<section class="card" id="end" tabindex="-1" aria-labelledby="endtitle" hidden>
+  <h2 id="endtitle"></h2>
+  <p id="summary"></p>
+  <section class="devolutiva-painel" id="devolutiva-do-jogo" hidden></section>
+  <button class="pri" id="rs">Jogar novamente</button>
+</section>
 
 <footer class="game-license" id="licenca" aria-label="Licença e créditos do jogo">
   <p>Crédito à equipe TrigPure Interative, de Jessica Camily Hildebrant e Peterson Luiz do Nascimento da Silva.</p>
   <p>O código, as questões e as ilustrações do jogo estão sob <a rel="license" href="https://creativecommons.org/licenses/by/4.0/deed.pt-br">CC BY 4.0</a>. <a href="documentos/licenciamento.html">Consultar a atribuição e o alcance da licença</a>.</p>
 </footer>
 </main>
+<script src="assets/devolutiva-jogos.js"></script>
 <script>
 (function(){
 var $=function(i){return document.getElementById(i)};
@@ -130,21 +139,52 @@ arch(76,100,10,14,'var(--p5)')+arch(98,100,10,14,'var(--p5)')+arch(212,100,10,14
 '<path d="M146 38 a14 14 0 0 1 28 0z" fill="var(--p1)"/>',
 '<line x1="160" y1="24" x2="160" y2="8" stroke="var(--fg)" stroke-width="2"/><polygon points="160,8 176,12 160,17" fill="var(--gold)"/>'];
 var N=12,S;
+var devolutiva = criarDevolutivaDoJogo({
+  titulo: 'Palácio Trigonométrico',
+  arquivo: 'devolutiva-palacio-trigonometrico.txt',
+  orientacao: 'Anote a fórmula ou identidade escolhida, as etapas do cálculo e como conferiu a resposta.'
+});
 function paint(){$('pal').innerHTML=PAR.slice(0,S.hits).join('');$('score').textContent=S.score;$('hits').textContent=S.hits+'/'+N;$('round').textContent=Math.min(S.i+1,N)+'/'+N}
 function load(){S.cur=GEN[S.i%6]();S.done=false;S.hint=false;var g=S.cur;
+devolutiva.desafio(g.q, g.tag);
 $('tag').textContent=g.tag;$('fig').innerHTML=g.fig;$('q').textContent=g.q;$('info').textContent='';$('msg').textContent='';$('msg').style.color='';$('nx').style.display='none';$('hb').disabled=false;
 var o=$('opts');o.innerHTML='';g.opts.forEach(function(t){var b=document.createElement('button');b.textContent=t;b.onclick=function(){pick(b,t)};o.appendChild(b)});paint()}
 function pick(b,t){if(S.done)return;S.done=true;var g=S.cur,m=$('msg');$('hb').disabled=true;
 if(t===g.ans){b.className='ok';var p=S.hint?5:10+Math.min(S.streak,5)*2;S.streak++;S.score+=p;S.hits++;m.style.color='var(--ok)';m.textContent='Correto! +'+p+' pontos e uma nova peça no palácio. '+g.sol}
 else{b.className='bad';S.streak=0;Array.prototype.forEach.call($('opts').children,function(x){if(x.textContent===g.ans)x.className='ok'});m.style.color='var(--bad)';m.textContent='Não foi dessa vez. '+g.sol}
+devolutiva.resposta({ escolhida: t, esperada: g.ans, acertou: t === g.ans, dica: S.hint, explicacao: g.sol });
 $('nx').style.display='block';$('nx').textContent=S.i+1>=N?'Ver resultado':'Próximo';paint()}
-function end(){$('game').style.display='none';var e=$('end');e.style.display='block';
-var t=S.hits===N?'Palácio concluído! Mestre de obras':S.hits>=9?'Engenheiro(a) civil':S.hits>=6?'Arquiteto(a) pleno(a)':S.hits>=3?'Arquiteto(a) júnior':'Estagiário(a) de obra';
-e.innerHTML='<h2 style="color:var(--p1);margin:0 0 6px">'+t+'</h2><p>'+S.hits+' de '+N+' peças erguidas · '+S.score+' pontos</p><button class="pri" id="rs">Jogar novamente</button>';
-$('rs').onclick=init}
-function init(){S={i:0,score:0,hits:0,streak:0};$('end').style.display='none';$('game').style.display='block';load()}
+function end() {
+  $('game').hidden = true;
+  $('endtitle').textContent = S.hits===N?'Palácio concluído! Mestre de obras':S.hits>=9?'Engenheiro(a) civil':S.hits>=6?'Arquiteto(a) pleno(a)':S.hits>=3?'Arquiteto(a) júnior':'Estagiário(a) de obra';
+  $('summary').textContent = S.hits+' de '+N+' peças erguidas · '+S.score+' pontos';
+  devolutiva.concluir({ acertos: S.hits, pontos: S.score });
+  $('end').hidden = false;
+  $('end').focus();
+}
+function init() {
+  S = {i:0,score:0,hits:0,streak:0};
+  devolutiva.iniciar();
+  $('end').hidden = true;
+  $('game').hidden = false;
+  load();
+}
 $('hb').onclick=function(){if(S.done)return;S.hint=true;$('info').textContent='Dica: '+S.cur.hint};
-$('nx').onclick=function(){S.i++;if(S.i>=N){paint();end()}else load()};
+$('nx').onclick = function () {
+  if (!S.done) return;
+  S.i++;
+  if (S.i >= N) {
+    paint();
+    end();
+  } else {
+    load();
+    $('q').focus();
+  }
+};
+$('rs').onclick = function () {
+  init();
+  $('q').focus();
+};
 init();
 })();
 </script>
